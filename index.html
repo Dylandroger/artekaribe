@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Artekaribe | Figuras decorativas por mayoreo</title>
+<meta name="description" content="Catálogo 2027 de Artekaribe: vírgenes, catrinas, cráneos, animales, calendarios y más figuras decorativas por mayoreo.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#e6f1ef">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23173b38'/%3E%3Cpath d='M16 6 26 26h-4l-2-4.5h-8L10 26H6zm0 7.5-2.6 5.5h5.200z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="saltar" href="#catalogo">Ir al catálogo</a>
+
+<header class="nav" id="nav">
+  <a class="marca" href="#inicio">Artekaribe</a>
+  <button class="nav-boton" id="menu" type="button" aria-expanded="false" aria-controls="nav-links">Menú</button>
+  <nav id="nav-links" aria-label="Principal">
+    <a href="#catalogo">Catálogo</a>
+    <a href="#temas">Temas</a>
+    <a href="#acabados">Acabados</a>
+    <a href="#pedidos">Cómo pedir</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <a class="nav-wa" data-wa href="https://wa.me/529981332960" target="_blank" rel="noopener">WhatsApp</a>
+</header>
+
+<main>
+  <section class="portada" id="inicio">
+    <div class="portada-texto">
+      <h1>Figuras decorativas por mayoreo</h1>
+      <div>
+        <p class="lema">Hechas y decoradas a mano, pieza por pieza.</p>
+        <p>Vírgenes, catrinas, cráneos, animales y calendarios, de 3 a 62 cm.</p>
+        <a class="boton" href="#catalogo">Ver catálogo</a>
+      </div>
+    </div>
+    <div class="repisa" id="repisa" role="group" aria-label="Piezas del catálogo a escala entre sí"></div>
+  </section>
+
+  <section class="seccion" id="temas" aria-labelledby="t-temas">
+    <h2 id="t-temas">Temas</h2>
+    <ul class="temas" id="lista-temas"></ul>
+  </section>
+
+  <section class="seccion" id="acabados" aria-labelledby="t-acabados">
+    <div class="intro">
+      <h2 id="t-acabados">Una figura, varios acabados</h2>
+      <p>No todas las piezas vienen en todos. En cada ficha ves cuáles hay.</p>
+    </div>
+    <ul class="acabados" id="lista-acabados"></ul>
+  </section>
+
+  <section class="catalogo" id="catalogo" aria-labelledby="t-catalogo">
+    <div class="intro">
+      <h2 id="t-catalogo">Catálogo 2027</h2>
+      <p id="conteo" aria-live="polite"></p>
+    </div>
+    <form class="filtros" id="filtros" role="search">
+      <div class="pestanas" id="pestanas" role="group" aria-label="Filtrar por tema"></div>
+      <div class="campos">
+        <input type="search" id="buscar" placeholder="Buscar" aria-label="Buscar pieza o clave" autocomplete="off">
+        <select id="f-acabado" aria-label="Acabado"><option value="">Acabado</option></select>
+      </div>
+    </form>
+    <div id="piezas"></div>
+    <div class="vacio" id="vacio" hidden>
+      <p>No hay piezas con esa búsqueda.</p>
+      <button class="boton" id="limpiar" type="button">Quitar filtros</button>
+    </div>
+  </section>
+
+  <section class="seccion pedidos" id="pedidos" aria-labelledby="t-pedidos">
+    <h2 id="t-pedidos">Cómo pedir</h2>
+    <ol>
+      <li><h3>Elige tus piezas</h3><p>Abre cada ficha para ver tamaños, acabados y su clave.</p></li>
+      <li><h3>Mándanos tu lista</h3><p>Escríbenos por WhatsApp las claves y cuántas piezas quieres de cada una.</p></li>
+      <li><h3>Confirmamos existencia</h3><p>Revisamos qué hay disponible y te respondemos con precio.</p></li>
+    </ol>
+  </section>
+</main>
+
+<footer class="pie" id="contacto">
+  <h2>Hablemos de tu pedido</h2>
+  <dl>
+    <div><dt>WhatsApp</dt><dd><a data-wa href="https://wa.me/529981332960" target="_blank" rel="noopener">998 133 2960</a></dd></div>
+    <div><dt>Correo</dt><dd><a href="mailto:artecaribe2020@gmail.com">artecaribe2020@gmail.com</a></dd></div>
+    <div><dt>Atiende</dt><dd>Porfirio Pérez Flores</dd></div>
+  </dl>
+</footer>
+
+<dialog id="ficha" aria-labelledby="ficha-nombre">
+  <button class="cerrar" id="cerrar" type="button" aria-label="Cerrar">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>
+  </button>
+  <div class="ficha-fotos" id="ficha-fotos"></div>
+  <div class="ficha-datos">
+    <h2 id="ficha-nombre"></h2>
+    <dl id="ficha-dl"></dl>
+    <a class="boton" id="ficha-wa" target="_blank" rel="noopener">Preguntar por WhatsApp</a>
+    <div class="parecidas"><h3>Del mismo tema</h3><ul id="parecidas"></ul></div>
+  </div>
+</dialog>
+
+<noscript><p style="padding:20px">Para ver el catálogo activa JavaScript, o escríbenos al 998 133 2960.</p></noscript>
+<script src="productos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
